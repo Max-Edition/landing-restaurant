@@ -1,6 +1,5 @@
 // ========================================
-// AURUM - JavaScript v2.0
-// Elegant Restaurant Interactions
+// AURUM
 // ========================================
 
 document.addEventListener('DOMContentLoaded', () => {
